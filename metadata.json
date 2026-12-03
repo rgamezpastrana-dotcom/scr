@@ -1,0 +1,6 @@
+{
+  "name": "Selector de SRC para QGIS",
+  "description": "Herramienta técnica de geodesia y cartografía para determinar el Sistema de Referencia de Coordenadas (SRC) óptimo en QGIS según ubicación y propósito del estudio.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
