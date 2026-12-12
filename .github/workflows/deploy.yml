@@ -29,7 +29,7 @@ jobs:
         run: bun install --frozen-lockfile
 
       - name: Compilar aplicacion
-        run: bun run build --base=/scr/
+        run: bunx vite build --base=/scr/
 
       - name: Configurar GitHub Pages
         uses: actions/configure-pages@v5
